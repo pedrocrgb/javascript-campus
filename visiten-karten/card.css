@@ -1,0 +1,37 @@
+html {
+    font-size: 62.5%;
+}
+
+h1 {
+    margin: 1rem 0;
+}
+
+div {
+    font-size: 1.6rem;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+#card {
+    border: 1px solid black;
+    padding: 8px;
+    width: fit-content;
+    padding: 0.6rem 5rem 0.6rem 1rem;
+}
+
+#fullName {
+    font-weight: bold;
+}
+
+.info {
+    font-weight: bold;
+}
+
+span#tele,
+span#mail {
+    font-style: italic;
+}
